@@ -65,7 +65,7 @@ CREATE TABLE tasks (
 
 - Place your project folder in your XAMPP/LAMP/MAMP/other web server’s root directory (`htdocs` or `www`).
 - Start Apache and MySQL.
-- Visit: `http://localhost/Task_Manager/index.php`
+- Visit: `http://localhost/task_manager/index.php`
 
 ### 6. Usage
 
